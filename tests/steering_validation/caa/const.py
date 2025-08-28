@@ -3,10 +3,10 @@ from pathlib import Path
 import torch
 
 # Model configuration
-MODEL_NAME = "meta-llama/Llama-2-7b-hf"
+MODEL_NAME = "distilbert/distilgpt2"
 MODEL_SIZE = "7b"
 MODEL_HIDDEN_DIM = 4096  # Hidden dimension for Llama-2-7b
-LAYER_INDEX = 14
+LAYER_INDEX = 3 # distill has 0-5
 MAX_EXAMPLES = 20  # Use only first 20 examples for fast testing (full dataset has 1000)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 TORCH_DTYPE = torch.float16
